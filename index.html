@@ -26,9 +26,9 @@
 <body>
 <main>
   <h1>Política de privacidade do GAINZ</h1>
-  <p class="muted">App GAINZ Tracker para Android (com.gainz.tracker). Vigente desde 30 de novembro de 2026.</p>
+  <p class="muted">App GAINZ Tracker para Android (com.gainz.tracker). Vigente desde 4 de dezembro de 2026 (versão anterior: 1º de dezembro de 2026, sem o backup numa pasta, o Trajeto dos mapas offline e a pausa do cardio; antes dela, 30 de novembro de 2026, com a CARTO no lugar da OpenFreeMap e sem compras).</p>
 
-  <p>O GAINZ é um app de treino, cardio, dieta e medidas corporais que funciona <strong>sem conta, sem servidor, sem anúncios e sem rastreamento de uso</strong>. Esta página explica que dados o app usa, onde eles ficam e o único caso em que algo sai do celular sem você pedir.</p>
+  <p>O GAINZ é um app de treino, cardio, dieta e medidas corporais que funciona <strong>sem conta, sem servidor, sem anúncios e sem rastreamento de uso</strong>. Esta página explica que dados o app usa, onde eles ficam e quando algo sai do celular.</p>
 
   <h2>Quem é o responsável</h2>
   <p>O GAINZ é mantido por Gainz-Tracker, nome usado por um desenvolvedor independente (pessoa física) no Brasil. Dúvidas ou pedidos sobre privacidade: <a href="mailto:gainz.trackerapp@gmail.com">gainz.trackerapp@gmail.com</a>.</p>
@@ -38,40 +38,47 @@
   <table>
     <tr><th>Dado</th><th>Para que serve</th></tr>
     <tr><td>Treinos (exercícios, séries, cargas, descanso, nota de disposição e anotações)</td><td>Histórico, recordes, resumos e conquistas</td></tr>
-    <tr><td>Cardio (rota pelo GPS, distância, tempo, ritmo)</td><td>Registrar e mostrar a atividade; a rota fica só no celular</td></tr>
+    <tr><td>Cardio (rota pelo GPS, distância, tempo ativo e pausas, ritmo; nas atividades sem GPS, o tempo do cronômetro com as pausas e o que você informa)</td><td>Registrar e mostrar a atividade; a rota não é enviada a ninguém e só sai do celular dentro dos backups, com o resto do banco do app</td></tr>
     <tr><td>Dieta e água (refeições, alimentos, calorias, lembretes)</td><td>Diário alimentar, planos e lembretes de água</td></tr>
     <tr><td>Medidas corporais (peso, altura, circunferências, dobras cutâneas, % de gordura, pressão arterial e frequência cardíaca de repouso, idade na avaliação)</td><td>Gráficos de evolução, índices como IMC e FFMI, metas e relatórios</td></tr>
-    <tr><td>Perfil (nome, @usuário, bio, foto, data de nascimento, gênero, altura, objetivo, nível de atividade)</td><td>Personalizar o app e calcular idade e estimativas</td></tr>
+    <tr><td>Perfil (nome, @usuário, bio, foto, data de nascimento, gênero, altura, objetivo, nível de atividade)</td><td>Personalizar o app e calcular idade e estimativas; a foto do perfil é reduzida, sem localização, e fica numa pasta do app</td></tr>
     <tr><td>Fotos de progresso</td><td>Comparar a evolução; ficam numa pasta do app, reduzidas e sem localização (EXIF/GPS descartados), fora da galeria</td></tr>
-    <tr><td>Registro de erros do app</td><td>Fica no celular; só sai se você escolher "Exportar log" e enviar para alguém</td></tr>
+    <tr><td>Mapas offline (as partes do mapa baixadas e a definição de cada área: o centro e o raio, ou o início, o destino e a largura do Trajeto)</td><td>Usar o mapa sem internet; ficam fora dos backups e são apagadas quando você remove a área</td></tr>
+    <tr><td>Compras do GAINZ+ (versão da Google Play): se está liberado, o plano, os códigos e as datas dos pedidos e da última conferência com a Google Play, e os tokens de compra (o identificador que a Google Play usa para confirmar cada compra)</td><td>Manter o GAINZ+ liberado sem internet por um tempo e montar o e-mail de reembolso; fica fora dos backups</td></tr>
+    <tr><td>Registro de erros do app</td><td>Fica no banco do app, no celular (por isso vai junto nos backups); sozinho, só sai se você escolher "Exportar log" e enviar para alguém</td></tr>
   </table>
   <p>Os dados de saúde e de condicionamento (medidas, pressão, frequência cardíaca, dieta, treinos) são usados <strong>apenas para as funções do próprio app</strong>. Não são usados para publicidade, não são vendidos e não são compartilhados.</p>
 
   <h2>O que sai do celular</h2>
   <ul>
-    <li><strong>Mapa do cardio.</strong> Com internet, o mapa baixa as imagens da região da <a href="https://carto.com/privacy">CARTO</a>, empresa de mapas (os dados do mapa são do OpenStreetMap). Para isso a CARTO recebe o seu endereço de internet (IP) e a área do mapa exibida, que durante uma atividade é a região onde você está. Os pontos da rota não são enviados. Sem internet, o app desenha só a rota.</li>
-    <li><strong>Backup do Android.</strong> Se o backup do Android estiver ligado no celular, o banco de dados do app (sem as fotos) é copiado, criptografado, para a <em>sua</em> conta Google, conforme as regras do Google. O desenvolvedor não tem acesso a essa cópia.</li>
-    <li><strong>O que você escolhe compartilhar.</strong> Relatórios em PDF/TXT, imagens de treino e cardio, o arquivo de backup (.gainzbackup) e o registro de erros só saem quando você usa o compartilhamento do sistema e escolhe o destino. A partir daí, quem recebe controla a cópia.</li>
+    <li><strong>Mapa do cardio.</strong> Com internet, o app baixa da <a href="https://openfreemap.org/privacy/">OpenFreeMap</a>, serviço gratuito de mapas (os dados do mapa são do OpenStreetMap), as partes do mapa da região exibida. Para isso a OpenFreeMap recebe o seu endereço de internet (IP) e a área do mapa exibida, que durante uma atividade é a região onde você está. Os pontos da rota não são enviados. Sem internet, o app desenha a rota sobre as áreas que você baixou ou sobre um fundo liso.</li>
+    <li><strong>Mapas offline e Trajeto.</strong> Com sua permissão de localização, o GAINZ consulta sua posição uma vez ao abrir Mapas offline e de novo se você tocar em "Atualizar a posição". A posição serve para centralizar a prévia e definir uma área em volta de você ou o início de um Trajeto. No Trajeto, você escolhe o destino tocando no mapa, e o app calcula no celular uma faixa em volta da linha reta entre os dois pontos, para escolher as partes do mapa a baixar. Com internet, o GAINZ consulta a <a href="https://openfreemap.org/privacy/">OpenFreeMap</a> e pode pedir partes do mapa já na prévia, antes de você começar um download; ao baixar, retomar ou atualizar uma área, o app pede as partes correspondentes. A OpenFreeMap recebe o endereço de internet (IP) da conexão, a identificação do app e as partes do mapa pedidas, que podem indicar a área vista ou escolhida. O GAINZ não envia à OpenFreeMap um histórico do GPS nem as coordenadas do início e do destino. Ao começar o download, a definição da área (com as coordenadas usadas para criá-la) e as partes baixadas ficam no armazenamento do app, fora dos backups do GAINZ e do Android; remover a área em Mapas offline apaga as duas.</li>
+    <li><strong>Compras (versão da Google Play).</strong> A assinatura, o pagamento único e a gorjeta do GAINZ+ são feitos pela Google Play, que processa o pagamento: o app não vê os dados do seu cartão, Pix ou conta. Para conferir as compras e mostrar os preços, o app conversa com a Google Play e guarda neste celular, fora dos backups, o estado das compras do GAINZ+ (se está liberado, o plano, os códigos e as datas dos pedidos e da última conferência, e os tokens de compra da Google Play). Se você der uma gorjeta, o selo "Apoiador" fica no banco do app e vai junto no backup. "Pedir reembolso" só abre um rascunho de e-mail no seu app de e-mail, com os códigos dos pedidos: nada é enviado sem você tocar em enviar. A biblioteca de cobrança da Google envia à Google registros técnicos dessa comunicação (sucesso, erro e conexão), conforme a <a href="https://policies.google.com/privacy">política de privacidade do Google</a>.</li>
+    <li><strong>Backup do Android.</strong> Se o backup do Android estiver ligado no celular, o banco de dados do app (sem as fotos) é copiado, criptografado, para a <em>sua</em> conta Google, conforme as regras do Google. Na transferência de dados do Android para um celular novo (por cabo ou Wi-Fi), vão o banco, as fotos de progresso e a foto do perfil. O desenvolvedor não tem acesso a essas cópias.</li>
+    <li><strong>O que você escolhe compartilhar.</strong> Relatórios em PDF/TXT, imagens de treino e cardio, a comparação de fotos de progresso e o registro de erros só saem quando você usa o compartilhamento do sistema e escolhe o destino; o card do cardio também pode ser salvo na galeria do celular, se você escolher. O arquivo de backup (.gainzbackup) sai pelo compartilhamento ou é gravado numa pasta que você escolhe (veja o item abaixo). A partir daí, quem recebe controla a cópia.</li>
+    <li><strong>Backup numa pasta.</strong> "Salvar backup" grava o arquivo de backup numa pasta que você escolhe no seletor do sistema. Se você ligar o backup automático (desligado por padrão), o app grava ali, com ele aberto, os 3 backups mais recentes. Se a pasta escolhida for de um serviço de nuvem, a cópia vai para esse serviço, conforme as regras dele. O desenvolvedor não tem acesso a esses arquivos.</li>
   </ul>
   <p>O app não usa SDK de anúncios, de análise de uso nem identificador de publicidade.</p>
 
   <h2>Permissões</h2>
   <ul>
-    <li><strong>Localização</strong> (só "durante o uso"): mede distância e rota enquanto uma atividade de cardio está em andamento, inclusive com a tela apagada, com o aviso "GPS ativo" na barra de notificações. O app não pede localização em segundo plano.</li>
+    <li><strong>Localização</strong> (só "durante o uso"). Em Mapas offline, o GAINZ lê uma posição pontual para mostrar a prévia e definir a área do download. No cardio ao ar livre, durante uma atividade que você iniciou, o GAINZ usa o GPS para medir a distância e registrar a rota, inclusive com a tela apagada, com o aviso do GPS em andamento na barra de notificações. Com a atividade pausada, o GPS continua ligado, mas os pontos não entram na distância nem na rota. As atividades sem GPS (esteira, bicicleta ergométrica, elíptico, natação, aula) não usam a localização. O app não pede a localização "o tempo todo".</li>
     <li><strong>Câmera:</strong> só quando você tira uma foto de progresso.</li>
-    <li><strong>Notificações e alarmes:</strong> treino e cardio em andamento, fim do descanso entre séries e lembretes de água.</li>
+    <li><strong>Galeria:</strong> as fotos que você escolhe (de progresso, do perfil ou de fundo do card do cardio) vêm pelo seletor do Android, e o app recebe só a foto escolhida. O card do cardio só vai para a galeria se você escolher salvar.</li>
+    <li><strong>Notificações:</strong> treino e cardio em andamento (com o nome do treino ou do cardio), fim do descanso entre séries e lembretes de água (com a meta). São avisos locais, criados no próprio celular: o app não recebe notificações pela internet. Conforme o Android e as suas preferências, eles podem aparecer na tela bloqueada.</li>
+    <li><strong>Alarmes e lembretes:</strong> um acesso separado, nas configurações do Android, que deixa os lembretes de água e o fim do descanso tocarem na hora exata. Sem ele, o Android pode atrasar os lembretes de água e, em alguns casos, o aviso do fim do descanso.</li>
   </ul>
 
   <h2>Segurança</h2>
   <ul>
     <li>Os dados ficam no armazenamento privado do app, que outros apps não leem.</li>
-    <li>As imagens do mapa são baixadas por conexão criptografada (HTTPS).</li>
+    <li>As partes do mapa são baixadas por conexão criptografada (HTTPS).</li>
     <li>As telas de fotos de progresso bloqueiam prints e gravação de tela (dá para desligar no app).</li>
-    <li>O arquivo de backup (.gainzbackup) <strong>não é criptografado</strong>: quem tiver o arquivo vê os dados. Guarde-o em lugar seguro.</li>
+    <li>O arquivo de backup (.gainzbackup) <strong>não é criptografado</strong>: ele leva o banco do app (todos os registros, inclusive o registro de erros), as fotos de progresso e a foto do perfil, e quem tiver o arquivo vê esses dados. Guarde-o em lugar seguro. Os mapas baixados e o estado das compras ficam fora dele.</li>
   </ul>
 
   <h2>Por quanto tempo os dados ficam e como apagar</h2>
-  <p>Os dados ficam no celular até você apagá-los. Excluir um registro no app tira esse registro das telas e dos relatórios. Desinstalar o app ou limpar os dados dele nas configurações do Android apaga tudo o que ele guardou no celular. A cópia do backup do Android fica na sua conta Google até você apagá-la nas configurações de backup do Google; backups e relatórios que você exportou ficam onde você os guardou.</p>
+  <p>Os dados ficam no celular até você apagá-los. Excluir um registro no app tira esse registro das telas e dos relatórios. Desinstalar o app ou limpar os dados dele nas configurações do Android apaga tudo o que ele guardou no celular. A cópia do backup do Android fica na sua conta Google até você apagá-la nas configurações de backup do Google; backups e relatórios que você exportou ficam onde você os guardou. Os arquivos de backup salvos numa pasta sua (inclusive os do backup automático) continuam lá depois de desinstalar; apague-os pelo gerenciador de arquivos.</p>
   <p>Como o desenvolvedor não recebe seus dados, não há cópia com ele para apagar. Se tiver dúvidas, escreva para o contato acima.</p>
 
   <h2>Idade</h2>
