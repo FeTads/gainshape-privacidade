@@ -1,4 +1,5 @@
-# GAINZ — política de privacidade
+# GAINSHAPE — política de privacidade e termos de uso
 
-Política de privacidade do app GAINZ Tracker para Android, publicada em
-https://fetads.github.io/gainz-privacidade/
+Política de privacidade e termos de uso do app GAINSHAPE para Android, publicados em
+https://fetads.github.io/gainshape-privacidade/ e
+https://fetads.github.io/gainshape-privacidade/termos.html
